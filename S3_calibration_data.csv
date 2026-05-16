@@ -1,0 +1,23 @@
+Year,Variable,Disclosed_value,Unit,Source
+2020,Tap-water withdrawal,70.6,Mm³/yr,TSMC 2021 Sustainability Report
+2021,Tap-water withdrawal,76.1,Mm³/yr,TSMC 2022 Sustainability Report
+2022,Tap-water withdrawal,96.8,Mm³/yr,TSMC 2023 Sustainability Report
+2023,Tap-water withdrawal,92.5,Mm³/yr,TSMC 2024 Sustainability Report
+2024,Tap-water withdrawal,94.6,Mm³/yr,TSMC 2024 Sustainability Report (preliminary)
+2020,Reclaimed-water supply,0.0,Mm³/yr,TSMC 2021 Sustainability Report
+2021,Reclaimed-water supply,0.0,Mm³/yr,TSMC 2022 Sustainability Report
+2022,Reclaimed-water supply,0.4,Mm³/yr,TSMC 2023 Sustainability Report
+2023,Reclaimed-water supply,12.6,Mm³/yr,TSMC 2024 Sustainability Report
+2024,Reclaimed-water supply,19.6,Mm³/yr,TSMC 2024 Sustainability Report (preliminary)
+2020,In-fab recycling efficiency,86.4,%,TSMC 2021 Sustainability Report
+2021,In-fab recycling efficiency,85.4,%,TSMC 2022 Sustainability Report
+2022,In-fab recycling efficiency,85.7,%,TSMC 2023 Sustainability Report
+2023,In-fab recycling efficiency,90.3,%,TSMC 2024 Sustainability Report
+2024,In-fab recycling efficiency,88.1,%,TSMC 2024 Sustainability Report (preliminary)
+2020,Water intensity,128.4,L/wafer-mask,TSMC 2021 Sustainability Report
+2021,Water intensity,119.9,L/wafer-mask,TSMC 2022 Sustainability Report
+2022,Water intensity,137.3,L/wafer-mask,TSMC 2023 Sustainability Report
+2023,Water intensity,176.4,L/wafer-mask,TSMC 2024 Sustainability Report
+2024,Water intensity,161.0,L/wafer-mask,TSMC 2024 Sustainability Report (preliminary)
+2021,Drought severity index (Taiwan),0.6,dimensionless,Water Resources Agency (2021); model calibration
+2024,Drought severity index (Taiwan),0.4,dimensionless,Model calibration (partial drought)
